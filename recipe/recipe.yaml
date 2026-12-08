@@ -1,5 +1,5 @@
 context:
-  version: "0.64.0"
+  version: "0.65.0"
   # The bundled library versions are pinned by the source tree, not chosen here:
   #   stdlib_version -> config/standard-library.json  (version + repo + contentPath, and
   #                                                    since 0.51.0 a `projects` list that
@@ -28,7 +28,7 @@ package:
 
 source:
   - url: https://github.com/elan8/spec42/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 9a2a46abb8f8a5a8827f687041e073f262a6120889fe389ce7726aeb600a9eb9
+    sha256: 813dfeef8285abbcd855593796d997d694fab00ffceb6052d7b26970d23b22e3
 
   # OMG SysML v2 / KerML standard library, embedded into the binary by the `embed-stdlib`
   # feature. The library versions below are those shipped in the ${{ stdlib_version }} release
