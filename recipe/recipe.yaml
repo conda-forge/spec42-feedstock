@@ -9,9 +9,10 @@ context:
   # `embed-kpar-libraries` features unless it finds these archives, so they have to be
   # fetched as recipe sources rather than by upstream's scripts/fetch-*.sh (which clone
   # and curl at build time). Re-check standard-library.json and every entry in
-  # config/libraries on every version bump; 0.57.0 no longer bundles method libraries.
+  # config/libraries on every version bump. The renderings library is packed from
+  # libraries/diagram-renderings in the spec42 source archive.
   stdlib_version: "2026-04"
-  domain_version: "0.9.0"
+  domain_version: "0.10.0"
   # Upstream tags the OMG release rather than attaching archives to it, and the whole
   # repository tarball is ~96 MB for ~250 kB of KPAR archives, so the individual files
   # are fetched from the tag instead. Keep a second host because raw.githubusercontent.com
@@ -101,7 +102,7 @@ source:
   # Elan8 domain libraries, embedded by the `embed-kpar-libraries` feature.
   # This is a prebuilt release asset, so build.rs copies it instead of packing it.
   - url: https://github.com/elan8/sysml-domain-libraries/releases/download/v${{ domain_version }}/elan8-domain-libraries-${{ domain_version }}.kpar
-    sha256: ecdce3833855e3889959a627e459fd17d68dbead769b4500cbd0d68c5ee555e1
+    sha256: c2cc5d845276eeef9c6944b294a0de955168dc91283a9ec6325a925a151afc45
     target_directory: .cache
 
 build:
