@@ -1,12 +1,12 @@
 # Elan8 domain libraries — licence and provenance
 
 The `spec42` binary embeds the domain library bundle from
-<https://github.com/elan8/sysml-domain-libraries/releases/download/v0.9.0/elan8-domain-libraries-0.9.0.kpar>
-(sha256 `ecdce3833855e3889959a627e459fd17d68dbead769b4500cbd0d68c5ee555e1`).
-Its `.project.json` declares version `0.9.0`, licence `MIT`, and publisher `elan8`.
+<https://github.com/elan8/sysml-domain-libraries/releases/download/v0.10.0/elan8-domain-libraries-0.10.0.kpar>
+(sha256 `c2cc5d845276eeef9c6944b294a0de955168dc91283a9ec6325a925a151afc45`).
+Its `.project.json` declares version `0.10.0`, licence `MIT`, and publisher `elan8`.
 
 The licence below is copied verbatim from
-<https://github.com/elan8/sysml-domain-libraries/blob/v0.9.0/LICENSE>.
+<https://github.com/elan8/sysml-domain-libraries/blob/v0.10.0/LICENSE>.
 
 ```text
 MIT License
