@@ -1,5 +1,5 @@
 context:
-  version: "0.65.1"
+  version: "0.66.0"
   # The bundled library versions are pinned by the source tree, not chosen here:
   #   stdlib_version -> config/standard-library.json  (version + repo + contentPath, and
   #                                                    since 0.51.0 a `projects` list that
@@ -11,7 +11,7 @@ context:
   # and curl at build time). Re-check standard-library.json and every entry in
   # config/libraries on every version bump. The renderings library is packed from
   # libraries/diagram-renderings in the spec42 source archive.
-  stdlib_version: "2026-04"
+  stdlib_version: "2026-05"
   domain_version: "0.12.1"
   # Upstream tags the OMG release rather than attaching archives to it, and the whole
   # repository tarball is ~96 MB for ~250 kB of KPAR archives, so the individual files
@@ -29,60 +29,60 @@ package:
 
 source:
   - url: https://github.com/elan8/spec42/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 7145c16497afa7f74182d12b42691e87a360d51ee0baba5236a544fefd1a9900
+    sha256: fb9a13b17f2b33622eb9ed48c57990ce7253ecab6175eb0be549930bd4425dab
 
   # OMG SysML v2 / KerML standard library, embedded into the binary by the `embed-stdlib`
   # feature. The library versions below are those shipped in the ${{ stdlib_version }} release
   # and are independent of the release date; they change when OMG revises a library.
   - url:
-      - ${{ stdlib_url }}/Kernel_Data_Type_Library-1.0.0.kpar
-      - ${{ stdlib_mirror_url }}/Kernel_Data_Type_Library-1.0.0.kpar
-    sha256: 9f2bf2ebf72c6cb9f4a53999afe5e382bf65acfbc0f455ce2ca5ffe1e621326d
+      - ${{ stdlib_url }}/Kernel_Data_Type_Library-1.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/Kernel_Data_Type_Library-1.1.0-dev.20260501.kpar
+    sha256: 435957d0c3245f90af7c7d3d7ab7b6678d4b50e0987d81682ace4370eafe8512
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/Kernel_Function_Library-1.0.0.kpar
-      - ${{ stdlib_mirror_url }}/Kernel_Function_Library-1.0.0.kpar
-    sha256: 05c57ed433073fde16f2a52bdbbe6ac099ce52520bfdf41893f7b49866aa24f4
+      - ${{ stdlib_url }}/Kernel_Function_Library-1.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/Kernel_Function_Library-1.1.0-dev.20260501.kpar
+    sha256: bd44ea22f729aaa3d9a9363a77a57bbfed3ce387da80b90a931cd5fe58f04a5f
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/Kernel_Semantic_Library-1.0.0.kpar
-      - ${{ stdlib_mirror_url }}/Kernel_Semantic_Library-1.0.0.kpar
-    sha256: e741ff98b689b6596da5078ec1693928a94d2f8a090a476e1f3e7a7f5d0abb84
+      - ${{ stdlib_url }}/Kernel_Semantic_Library-1.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/Kernel_Semantic_Library-1.1.0-dev.20260501.kpar
+    sha256: 9c5ca6152a5df719e448c60d5106c6f884e40264e2e7cbc7b5e93df7b3d31e20
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Analysis_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Analysis_Library-2.0.0.kpar
-    sha256: aa9b52c8e5954fefd8957400aa5a8a748d13e0bc227f5c1f7c6c5cc852e086d9
+      - ${{ stdlib_url }}/SysML_Analysis_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Analysis_Library-2.1.0-dev.20260501.kpar
+    sha256: acfb294ec4e1f515a1244210979376c8c5a32ac23f33bd829d746ff3835b24f3
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Cause_and_Effect_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Cause_and_Effect_Library-2.0.0.kpar
-    sha256: 022c3cc4a99aad9ce0d98a7c7c6de7eb6c4f6a2020cf85cb21c250fb5c737b64
+      - ${{ stdlib_url }}/SysML_Cause_and_Effect_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Cause_and_Effect_Library-2.1.0-dev.20260501.kpar
+    sha256: 3aff0fbd507e4c902f68bab33864cca4f08967eaeb17fd4ec1ee0cf72fc20b32
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Geometry_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Geometry_Library-2.0.0.kpar
-    sha256: 96b3f9de7d6e8be1638aa5e68386b389bf9f9030b57c8febcbfb253eb12dacac
+      - ${{ stdlib_url }}/SysML_Geometry_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Geometry_Library-2.1.0-dev.20260501.kpar
+    sha256: 50adc19cfaae219fa083c3d8f681b11a6e6b7740abc5469f5334388166660222
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Metadata_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Metadata_Library-2.0.0.kpar
-    sha256: 428cebf6efb4ace8320a1bb660369988b4d8634997b054dd1ffca3da5568c4c5
+      - ${{ stdlib_url }}/SysML_Metadata_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Metadata_Library-2.1.0-dev.20260501.kpar
+    sha256: bfebcc1c43c3c449b033c012d1faae0a391d94b442e981f5e468a25364411956
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Quantities_and_Units_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Quantities_and_Units_Library-2.0.0.kpar
-    sha256: 2da5cc70598fd6fcfe2e3e9503942a48da2120252fffa0b9ff012a601f9a3acb
+      - ${{ stdlib_url }}/SysML_Quantities_and_Units_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Quantities_and_Units_Library-2.1.0-dev.20260501.kpar
+    sha256: 5faf347da0655591dec491bc9c61df7e2706af0b3be0be6ddaeabb96da2dc539
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Requirement_Derivation_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Requirement_Derivation_Library-2.0.0.kpar
-    sha256: ce0e0246d47b613e5a1a39ed253071f89d3c69035afc5282076b381f1a633238
+      - ${{ stdlib_url }}/SysML_Requirement_Derivation_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Requirement_Derivation_Library-2.1.0-dev.20260501.kpar
+    sha256: 3d747c68fab9a8db39471fb6326a537c557cef5d16135a42375aad65b2bfb9cd
     target_directory: ${{ stdlib_dir }}
   - url:
-      - ${{ stdlib_url }}/SysML_Systems_Library-2.0.0.kpar
-      - ${{ stdlib_mirror_url }}/SysML_Systems_Library-2.0.0.kpar
-    sha256: 7a8ea690b110466f50c52b8c594b9815a331377baebc2794958203b264d01bac
+      - ${{ stdlib_url }}/SysML_Systems_Library-2.1.0-dev.20260501.kpar
+      - ${{ stdlib_mirror_url }}/SysML_Systems_Library-2.1.0-dev.20260501.kpar
+    sha256: de4fba5c1c031ecff02b37ab4c807f29c039c6e65c7fbb0b07b32b6340626ea1
     target_directory: ${{ stdlib_dir }}
 
   # Licence covering the embedded standard library above. It also covers the ELK.js
